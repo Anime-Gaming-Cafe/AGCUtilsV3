@@ -1,0 +1,14 @@
+{
+    "token": "example",
+    "ownerIds": [],
+    "prefixes": ["."],
+    "testGuildIds": [],
+    "databaseConfig": {
+        "serverName": "example",
+        "port": 5432,
+        "name": "example",
+        "user": "example",
+        "password": "example"
+    },
+    "w": "example"
+}
